@@ -1,0 +1,10 @@
+services:
+  ocr:
+    build: .
+    ports:
+      - "5050:5050"
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 5050
+    restart: unless-stopped

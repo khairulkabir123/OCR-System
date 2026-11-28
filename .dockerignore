@@ -1,0 +1,14 @@
+.env
+.git
+portable-python
+models
+web_output
+output
+final_markdown
+test_output
+test_input
+*.pdf
+*.png
+*.jpg
+__pycache__
+.pytest_cache

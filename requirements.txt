@@ -1,0 +1,8 @@
+Pillow>=10.0
+pytesseract>=0.3.13
+# Recommended for Bengali + English printed documents:
+easyocr>=1.7.2
+python-dotenv>=1.0
+Flask>=3.0
+PyMuPDF>=1.24
+waitress>=3.0

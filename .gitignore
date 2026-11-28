@@ -1,0 +1,13 @@
+.env
+portable-python/
+models/
+web_output/
+output/
+test_output/
+api_5page_test/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pdf
+*.png
+*.jpg
